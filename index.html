@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Halloween pick the best </title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<section id="menuView" class="view active">
+  <h1 class="brand">Pick the Best Emoji Answer 🎃</h1>
+  <div class="menu-grid">
+    <button id="playBtn" class="menu-card"><div class="title">Play</div></button>
+  </div>
+</section>
+
+<section id="gameView" class="view">
+  <header class="game-top">
+    <button id="backBtn" class="ghost">← Back</button>
+  </header>
+
+  <div class="about">
+    <h2>How it works</h2>
+    <p>
+      You’ll see a Halloween sentence. Choose the answer with emojis that match the sentence
+      <b>and the order</b>. Wrong order = wrong answer. Happy Halloween!
+    </p>
+  </div>
+
+  <div class="qnav">
+    <button id="prevBtn" class="ghost">‹ Prev</button>
+    <div id="qCounter" class="counter">Question 1 / 20</div>
+    <button id="nextBtn" class="ghost">Next ›</button>
+  </div>
+
+  <h1 id="qText" class="qtext">—</h1>
+
+  <div id="opts" class="opts"></div>
+</section>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
